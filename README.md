@@ -10,33 +10,35 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
+Step 1: Open the CAD software and create a new drawing or sketch.
+
+Step 2: Select the required sketch plane and draw horizontal and vertical construction centre lines.
+
+Step 3: Draw the central concentric circles to form the hub, using the dimensions shown in the reference drawing.
+
+Step 4: Create the six outer circular features at the specified positions around the centre.
+
+Step 5: Join the outer circular regions using lines and tangent arcs to form the component outline.
+
+Step 6: Draw the inner curved slots and circular boundaries around the central hub.
+
+Step 7: Apply the required dimensions, including the 50 mm spacing, 60 mm offsets, and the radii and diameters
+indicated in the drawing.
+
+Step 8: Use trim, extend, and other editing tools to remove unwanted sketch portions and clean the profile.
+
+Step 9: Check the symmetry, hole positions, and dimensions against the reference drawing.
+
+Step 10: Save the completed drawing and export it as a PDF or image for submission.
  
  
  ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ <img width="383" height="317" alt="exe 1 2" src="https://github.com/user-attachments/assets/b4a2ae90-fca3-4a26-ae32-a340df9e7cfd" />
+
 
  ## OUTPUT
- 
+ <img width="2382" height="1684" alt="image" src="https://github.com/user-attachments/assets/dc0b5d92-27d0-487f-b0c4-66616fce81f2" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
